@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1000000000000000000000000000015, type: 3}
+  m_Name: WorldGenerationTuning
+  m_EditorClassIdentifier: 
+  chunkHeight: 16
+  lookAheadDistance: 28
+  cleanupMargin: 8
+  originRebaseThreshold: 500
+  playfieldHalfWidth: 4.5
+  edgePadding: 0.3
+  startingPlatformWidth: 6.5
+  platformWidthRange: {x: 1.3, y: 2.05}
+  platformHeight: 0.28
+  verticalStepRange: {x: 3.85, y: 4.65}
+  maxHorizontalSeparation: 3.8
+  minimumHorizontalSpacing: 1.35
+  optionalSecondaryPlatformChance: 0.22
+  movingPlatformChance: 0.18
+  movingPlatformSpeedRange: {x: 1.3, y: 2.3}
+  movingPlatformHalfRange: 1.5
+  breakablePlatformChance: 0.14
+  springPadChance: 0.12
+  springPadBoostMultiplier: 1.38
+  thermalSpawnChancePerChunk: 0.36
+  thermalWidth: 1.45
+  thermalHeightRange: {x: 5.5, y: 7.5}
+  thermalThrowMultiplier: 1.75
+  thermalDissipationDuration: 0.85
+  aerialFoeSpawnChancePerChunk: 0.45
+  aerialFoePatrolHalfRange: 1.55
+  aerialFoePatrolSpeedRange: {x: 1.5, y: 2.5}
+  aerialFoeStompBounceMultiplier: 1.38
+  platformHazardProbability: 0.22
+  maxPlatformHazardProbability: 0.4
+  minPlatformWidthForHazard: 1.85
+  platformHazardWidth: 0.48
+  platformHazardYOffset: 0.24
+  platformHazardEdgeInset: 0.08
+  twoSpikeProbability: 0.38
+  twoSpikePlatformWidthRange: {x: 2.35, y: 2.65}
+  trapPlatformChanceOnSecondary: 0.28
+  fallingHazardSpawnChance: 0.8
+  fallingHazardIntervalRange: {x: 2.8, y: 4.4}
+  fallingWarningDuration: 0.85
+  fallingWarningTopInset: 0.7
+  fallingHazardSpawnOffset: 1.2
+  fallingHazardInitialSpeed: 3.8
+  fallingHazardGravityScale: 1.2
+  fallingHazardMinReactionSpacing: 1.8
+  maxConcurrentFallingHazards: 2
+  powerupSpawnChancePerChunk: 0.5
+  powerupYOffset: 0.6
+  coinSpawnChancePerChunk: 0.75
+  difficultyRampDistance: 260
+  minStepWeightAtStart: 0.25
+  platformPoolPrewarm: 32
+  platformPoolMaxSize: 56
+  platformHazardPoolPrewarm: 18
+  platformHazardPoolMaxSize: 36
+  trapPlatformPoolPrewarm: 6
+  trapPlatformPoolMaxSize: 12
+  powerupPoolPrewarm: 6
+  powerupPoolMaxSize: 12
+  coinPoolPrewarm: 28
+  coinPoolMaxSize: 56
+  fallingHazardPoolPrewarm: 6
+  fallingHazardPoolMaxSize: 12
+  thermalPoolPrewarm: 6
+  thermalPoolMaxSize: 12
+  aerialFoePoolPrewarm: 6
+  aerialFoePoolMaxSize: 12
